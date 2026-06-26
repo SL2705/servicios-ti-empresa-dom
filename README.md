@@ -3,7 +3,7 @@
 Aplicación web para la empresa Servicios de TI de Juárez que muestra de forma interactiva los servicios ofrecidos y los consultores especializados en cada área.
 
 ### Link de visualización de la aplicación web:
-https://tu-usuario.github.io/servicios-ti-juarez/
+https://sl2705.github.io/servicios-ti-empresa-dom/
 
 ## Descripción
 
